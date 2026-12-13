@@ -1,0 +1,8 @@
+allowBuilds:
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+
+overrides:
+  # next pins an old postcss with known advisories (GHSA-fxqj-rqcc-2cmp and others); build-time only.
+  "next>postcss": "^8.5.23"

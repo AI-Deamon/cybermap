@@ -1,0 +1,16 @@
+# Supabase project settings used by the Supabase CLI (`supabase link`, `supabase db push`).
+# Local development and tests run the same migrations in PGlite (see tests/helpers/db.ts),
+# so Docker is not required.
+project_id = "cybermap"
+
+[db]
+major_version = 15
+
+[auth]
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["http://localhost:3000/auth/callback"]
+
+[auth.external.github]
+enabled = true
+client_id = "env(SUPABASE_AUTH_GITHUB_CLIENT_ID)"
+secret = "env(SUPABASE_AUTH_GITHUB_SECRET)"

@@ -1,0 +1,345 @@
+[
+  {
+    "question": "How does cross-site scripting work?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/cross-site-scripting",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+      "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS",
+      "https://owasp.org/www-project-juice-shop/"
+    ]
+  },
+  {
+    "question": "How do I prevent XSS in my web app?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/cross-site-scripting",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+      "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS",
+      "https://owasp.org/www-project-juice-shop/"
+    ]
+  },
+  {
+    "question": "What is DOM-based XSS?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/cross-site-scripting",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+      "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS",
+      "https://owasp.org/www-project-juice-shop/"
+    ]
+  },
+  {
+    "question": "What is SQL injection?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/sql-injection",
+      "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+      "https://owasp.org/www-project-juice-shop/"
+    ]
+  },
+  {
+    "question": "How do parameterised queries stop SQL injection?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/sql-injection",
+      "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+      "https://owasp.org/www-project-juice-shop/"
+    ]
+  },
+  {
+    "question": "Where can I practise SQL injection legally?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/sql-injection",
+      "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+      "https://owasp.org/www-project-juice-shop/"
+    ]
+  },
+  {
+    "question": "What is a CSRF attack?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/csrf",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+      "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/CSRF"
+    ]
+  },
+  {
+    "question": "How do SameSite cookies help against CSRF?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/csrf",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+      "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/CSRF"
+    ]
+  },
+  {
+    "question": "How do CSRF tokens work?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/csrf",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+      "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/CSRF"
+    ]
+  },
+  {
+    "question": "What is server-side request forgery?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/ssrf",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html"
+    ]
+  },
+  {
+    "question": "How can SSRF reach cloud metadata services?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/ssrf",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html"
+    ]
+  },
+  {
+    "question": "What is an IDOR vulnerability?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/access-control",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+      "https://owasp.org/www-project-juice-shop/"
+    ]
+  },
+  {
+    "question": "How do I design authorization checks correctly?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/access-control",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+      "https://owasp.org/www-project-juice-shop/"
+    ]
+  },
+  {
+    "question": "What is broken access control?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/access-control",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+      "https://owasp.org/www-project-juice-shop/"
+    ]
+  },
+  {
+    "question": "How do I start using Wireshark?",
+    "relevant_urls": [
+      "https://www.wireshark.org/docs/wsug_html_chunked/",
+      "https://www.wireshark.org/",
+      "https://www.malware-traffic-analysis.net/"
+    ]
+  },
+  {
+    "question": "How can I analyse a packet capture of malware traffic?",
+    "relevant_urls": [
+      "https://www.wireshark.org/docs/wsug_html_chunked/",
+      "https://www.wireshark.org/",
+      "https://www.malware-traffic-analysis.net/"
+    ]
+  },
+  {
+    "question": "How do I filter traffic in Wireshark?",
+    "relevant_urls": [
+      "https://www.wireshark.org/docs/wsug_html_chunked/",
+      "https://www.wireshark.org/",
+      "https://www.malware-traffic-analysis.net/"
+    ]
+  },
+  {
+    "question": "How do I scan a network to find open ports?",
+    "relevant_urls": ["https://nmap.org/book/man.html"]
+  },
+  {
+    "question": "What does Nmap do?",
+    "relevant_urls": ["https://nmap.org/book/man.html"]
+  },
+  {
+    "question": "How can I learn cryptography with hands-on challenges?",
+    "relevant_urls": [
+      "https://cryptohack.org/",
+      "https://cryptopals.com/",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html"
+    ]
+  },
+  {
+    "question": "Why is ECB mode insecure?",
+    "relevant_urls": [
+      "https://cryptohack.org/",
+      "https://cryptopals.com/",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html"
+    ]
+  },
+  {
+    "question": "How should I store encrypted data safely?",
+    "relevant_urls": [
+      "https://cryptohack.org/",
+      "https://cryptopals.com/",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html"
+    ]
+  },
+  {
+    "question": "What happens during a TLS 1.3 handshake?",
+    "relevant_urls": [
+      "https://tls13.xargs.org/",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html",
+      "https://ssl-config.mozilla.org/"
+    ]
+  },
+  {
+    "question": "How do I configure TLS securely on my server?",
+    "relevant_urls": [
+      "https://tls13.xargs.org/",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html",
+      "https://ssl-config.mozilla.org/"
+    ]
+  },
+  {
+    "question": "How should passwords be stored?",
+    "relevant_urls": [
+      "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "https://portswigger.net/web-security/authentication"
+    ]
+  },
+  {
+    "question": "What are common authentication vulnerabilities?",
+    "relevant_urls": [
+      "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "https://portswigger.net/web-security/authentication"
+    ]
+  },
+  {
+    "question": "How do I design a secure login?",
+    "relevant_urls": [
+      "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "https://portswigger.net/web-security/authentication"
+    ]
+  },
+  {
+    "question": "How does OAuth 2.0 work?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/oauth",
+      "https://oauth.net/2/",
+      "https://cheatsheetseries.owasp.org/cheatsheets/OAuth2_Cheat_Sheet.html"
+    ]
+  },
+  {
+    "question": "What are common OAuth security mistakes?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/oauth",
+      "https://oauth.net/2/",
+      "https://cheatsheetseries.owasp.org/cheatsheets/OAuth2_Cheat_Sheet.html"
+    ]
+  },
+  {
+    "question": "What is OpenID Connect used for?",
+    "relevant_urls": [
+      "https://portswigger.net/web-security/oauth",
+      "https://oauth.net/2/",
+      "https://cheatsheetseries.owasp.org/cheatsheets/OAuth2_Cheat_Sheet.html"
+    ]
+  },
+  {
+    "question": "How does a stack buffer overflow work?",
+    "relevant_urls": [
+      "https://pwn.college/",
+      "https://ropemporium.com/",
+      "https://guyinatuxedo.github.io/"
+    ]
+  },
+  {
+    "question": "What is return-oriented programming?",
+    "relevant_urls": [
+      "https://pwn.college/",
+      "https://ropemporium.com/",
+      "https://guyinatuxedo.github.io/"
+    ]
+  },
+  {
+    "question": "How do exploit mitigations like ASLR work?",
+    "relevant_urls": [
+      "https://pwn.college/",
+      "https://ropemporium.com/",
+      "https://guyinatuxedo.github.io/"
+    ]
+  },
+  {
+    "question": "How do I analyse a memory dump?",
+    "relevant_urls": [
+      "https://github.com/volatilityfoundation/volatility3",
+      "https://volatility3.readthedocs.io/"
+    ]
+  },
+  {
+    "question": "What is Volatility used for?",
+    "relevant_urls": [
+      "https://github.com/volatilityfoundation/volatility3",
+      "https://volatility3.readthedocs.io/"
+    ]
+  },
+  {
+    "question": "What is MITRE ATT&CK?",
+    "relevant_urls": ["https://attack.mitre.org/"]
+  },
+  {
+    "question": "How are attacker techniques categorised?",
+    "relevant_urls": ["https://attack.mitre.org/"]
+  },
+  {
+    "question": "How do I write detection rules for a SIEM?",
+    "relevant_urls": ["https://github.com/SigmaHQ/sigma", "https://attack.mitre.org/"]
+  },
+  {
+    "question": "What is detection engineering?",
+    "relevant_urls": ["https://github.com/SigmaHQ/sigma", "https://attack.mitre.org/"]
+  },
+  {
+    "question": "How do attackers escalate privileges on Linux?",
+    "relevant_urls": ["https://gtfobins.github.io/", "https://lolbas-project.github.io/"]
+  },
+  {
+    "question": "What are living-off-the-land binaries on Windows?",
+    "relevant_urls": ["https://gtfobins.github.io/", "https://lolbas-project.github.io/"]
+  },
+  {
+    "question": "How do I run a threat modeling session?",
+    "relevant_urls": [
+      "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+      "https://www.threatmodelingmanifesto.org/"
+    ]
+  },
+  {
+    "question": "Why should teams do threat modeling?",
+    "relevant_urls": [
+      "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+      "https://www.threatmodelingmanifesto.org/"
+    ]
+  },
+  {
+    "question": "How do I test the security of an Android app?",
+    "relevant_urls": ["https://mas.owasp.org/MASTG/"]
+  },
+  {
+    "question": "How can I harden Docker containers?",
+    "relevant_urls": [
+      "https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html",
+      "https://madhuakula.com/kubernetes-goat/"
+    ]
+  },
+  {
+    "question": "How do I practise Kubernetes attacks safely?",
+    "relevant_urls": [
+      "https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html",
+      "https://madhuakula.com/kubernetes-goat/"
+    ]
+  },
+  {
+    "question": "How are misconfigured S3 buckets exploited?",
+    "relevant_urls": ["http://flaws.cloud/", "https://github.com/RhinoSecurityLabs/cloudgoat"]
+  },
+  {
+    "question": "How do AWS IAM misconfigurations lead to compromise?",
+    "relevant_urls": ["http://flaws.cloud/", "https://github.com/RhinoSecurityLabs/cloudgoat"]
+  },
+  {
+    "question": "How do I get started with reverse engineering binaries?",
+    "relevant_urls": ["https://ghidra-sre.org/"]
+  },
+  {
+    "question": "How do I respond to a security incident?",
+    "relevant_urls": ["https://csrc.nist.gov/pubs/sp/800/61/r3/final"]
+  }
+]

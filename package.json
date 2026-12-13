@@ -1,0 +1,63 @@
+{
+  "name": "cybermap",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Open-source map of free, verified cybersecurity learning resources",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit",
+    "db:migrate": "tsx scripts/migrate.mts",
+    "db:seed": "tsx scripts/seed.mts",
+    "test": "vitest run --project unit",
+    "test:integration": "vitest run --project integration",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "jobs:daily": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/jobs-daily.ts",
+    "purge:ai-queries": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/purge-ai-queries.ts",
+    "license:check": "node scripts/license-check.mjs",
+    "vercel-build": "pnpm db:migrate && next build",
+    "ai:smoke": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/ai-smoke.ts",
+    "ai:eval": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/ai-eval.ts",
+    "perf:check": "tsx scripts/perf-check.ts"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
+    "d3": "^7.9.2",
+    "next": "^15.5.29",
+    "postgres": "^4.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@electric-sql/pglite": "^0.6.3",
+    "@eslint/eslintrc": "^3.3.7",
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/d3": "^7.4.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.29",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.2",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
